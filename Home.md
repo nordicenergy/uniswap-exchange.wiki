@@ -9,7 +9,7 @@ Uniswap is open source and functions as a public good. There is no central token
 
 This site will serve as a project overview for Uniswap - explaining how it works, how to use it, and how to build on top of it. These docs are actively being worked on and more information will be added on an ongoing basis.
 
-V1 Features
+### V1 Features
 
 Add support for any ERC20 token using the Uniswap factory
 Join liquidity pools to collect fees on ETH-ERC20 pairs
@@ -23,7 +23,8 @@ Buy ERC20 tokens from any wallet using ENS
 Partially verified smart contracts written in Vyper
 Mobile-optimized open source frontend implementation
 Funded through an Ethereum Foundation grant
-Resources
+
+### Resources
 
 Website
 Github
@@ -32,7 +33,9 @@ Reddit
 Slack
 Email
 Whitepaper
-How it works
+
+
+### How it works
 
 Uniswap is made up of a series of ETH-ERC20 exchange contracts. There is exactly one exchange contract per ERC20 token. If a token does not yet have an exchange it can be created by anyone using the Uniswap factory contract. The factory serves as a public registry and is used to look up all token and exchange addresses added to the system.
 
@@ -40,7 +43,7 @@ Each exchange holds reserves of both ETH and its associated ERC20 token. Anyone 
 
 Exchange contracts are automated market makers between an ETH-ERC20 pair. Traders can swap between the two in either direction by adding to the liquidity reserve of one and withdrawing from the reserve of the other. Since ETH is a common pair for all ERC20 exchanges, it can be used as an intermediary allowing direct ERC20-ERC20 trades in a single transaction. Users can specify a recipient address if they want to receive purchased tokens at a different address from the one used to make a transaction.
 
-ERC20 to ERC20 trades in Uniswap
+### ERC20 to ERC20 trades in Uniswap
 
 Uniswap uses a "constant product" market making formula which sets the exchange rate based off of the relative size of the ETH and ERC20 reserves, and the amount with which an incoming trade shifts this ratio. Selling ETH for ERC20 tokens increases the size of the ETH reserve and decreases the size of the ERC20 reserve. This shifts the reserve ratio, increasing the ERC20 token's price relative to ETH for subsequent transactions. The larger a trade relative to the total size of the reserves, the more price slippage will occur. Essentially, exchange contracts use the open financial market to decide on the relative value of a pair and uses that as a market making strategy.
 
@@ -52,7 +55,7 @@ The reason only one exchange per token can be registered to the factory is to en
 
 Upgrading censorship resistant, decentralized smart contracts is difficult. If significant improvements are made to the system a new version will be released. Liquidity providers can choose between moving to the new system or staying in the old one. If possible, new versions will be backwards compatible and able to trade ERC20-to-ERC20 with the old versions similar to a custom pool.
 
-How to use it
+### How to use it
 
 Uniswap.io is the landing page for the Uniswap protocol. It describes the project and directs users where they need to go.
 
@@ -60,6 +63,6 @@ The Uniswap smart contracts live on Ethereum. Anyone can interact with them dire
 
 The Uniswap frontend is an open source interface designed to improve user experience when interacting with the smart contracts. Anyone can use the source code to host an interface, or build their own. Hosted interfaces are independent of Uniswap, and should comply with their jurisdictional laws and regulations.
 
-List of interfaces (updated November 2, 2018)
+List of interfaces (updated February 18 2, 2020)
 
 Uniswap.exchange
